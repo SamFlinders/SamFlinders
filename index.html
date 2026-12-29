@@ -1,136 +1,71 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="notebook">
-    <head>
-        <script src="theme.js" defer></script>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Sam Flinders Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
+---
+layout: default
+title: Home
+---
 
+<!-- Introduction/Title Block -->
+<section class="section-base">
+    <h2 class="section-title">Introduction</h2>
+    <article class="intro">
+        <p>Welcome to my website.</p>
+        <p>Here you'll find my projects and work.</p>
+    </article>
+</section>
 
-    <body>
-        <!-- Header with navigation -->
-        <header class="site-header">
-            <h1 class="title">Sam Flinders</h1>
+<!-- Featured Projects -->
+<section class="section-base">
 
-            <nav class="site-nav">
-                <a href="index.html">Home</a>
-                <!-- Add link to latest page here later-->
-                <a href="projects_page.html">Projects</a>
-                <a href="about.html">About</a>
-            </nav>
+    <section class="card-title">
+        <h2 class="section-title">Featured Pages</h2>
+    </section>  
 
-        </header>
+    <!-- Project cards -->
+    <div class="card-container">
 
-        <!-- Main content -->
-        <main>
-            <!-- Introduction/Title Block -->
-            <section class="section-base">
-                <h2 class="section-title">Introduction</h2>
-                <article class="intro">
-                    <p>Welcome to my website.</p>
-                    <p>Here you'll find my projects and work.</p>
-                </article>
-            </section>
+        <!-- BSLI Card -->
+        <a href="rocketry.html" class="project-link">
+            <article class="card-project">
+                <h3 class="card-title">High Powered Rocketry (BSLI)</h3>
+                
+                <!-- Thumbnail Image -->
+                <figure>
+                    <img src="images/full-rocket.png"
+                    alt = "Carbon fiber fabric being rolled onto an aluminum mandrel">
 
-            <!-- Featured Projects -->
-            <section class="section-base">
+                    <figcaption class="caption">
+                        Two-Stage SRAD Rocket
+                    </figcaption>
+                </figure>
 
-                <section class="card-title">
-                    <h2 class="section-title">Featured Pages</h2>
-                </section>  
+                <!-- Card Text -->
+                <p class="card-body-text">
+                        My work in the design, simulation, manufacturing, and testing of a high-powered rocket for Buckeye Space Launch Initiative
+                    </p>
 
-                <!-- Project cards -->
-                <div class="card-container">
+            </article>
+        </a>
 
-                    <!-- BSLI Card -->
-                    <a href="rocketry.html" class="project-link">
-                        <article class="card-project">
-                            <h3 class="card-title">High Powered Rocketry (BSLI)</h3>
-                            
-                            <!-- Thumbnail Image -->
-                            <figure>
-                                <img src="images/full-rocket.png"
-                                alt = "Carbon fiber fabric being rolled onto an aluminum mandrel">
+        <!-- Space Capstone Card -->
+        <a href="space-capstone-main.html" class="project-link">
+            <article class="card-project">
+                <h3 class="card-title">Senior Design Project</h3>
 
-                                <figcaption class="caption">
-                                    Two-Stage SRAD Rocket
-                                </figcaption>
-                            </figure>
+                <!-- Thumbnail Image -->
+                <figure>
+                    <img src="images/Satellite-overview-drawing.png"
+                    alt = "Far Side Lunar Communication Satellite">
 
-                            <!-- Card Text -->
-                            <p class="card-body-text">
-                                    My work in the design, simulation, manufacturing, and testing of a high-powered rocket for Buckeye Space Launch Initiative
-                             </p>
+                    <figcaption class="caption">
+                        Far-Side Lunar Communications Satellite
+                    </figcaption>
+                </figure>
 
-                        </article>
-                    </a>
+                <!-- Card Text -->
+                <p class="card-body-text">
+                    This project involved designing a satellite for lunar communication. (more info later)
+                </p>
+            </article>
+        </a>
+    </div>
+</section>
 
-                    <!-- Space Capstone Card -->
-                    <a href="space-capstone-main.html" class="project-link">
-                        <article class="card-project">
-                            <h3 class="card-title">Senior Design Project</h3>
-
-                            <!-- Thumbnail Image -->
-                            <figure>
-                                <img src="images/Satellite-overview-drawing.png"
-                                alt = "Far Side Lunar Communication Satellite">
-
-                                <figcaption class="caption">
-                                    Far-Side Lunar Communications Satellite
-                                </figcaption>
-                            </figure>
-
-                            <!-- Card Text -->
-                            <p class="card-body-text">
-                                This project involved designing a satellite for lunar communication. (more info later)
-                            </p>
-                        </article>
-                    </a>
-                </div>
-            </section>
-
-        </main>
-
-        <!-- Footer -->
-         <footer class="footer">
-
-            <!-- Theme Picker -->
-            <div class="theme-picker" role="group" aria-label="Theme picker">
-
-                <!-- Theme Buttons -->
-                <button type="button" data-theme="notebook">
-                    Notebook
-                </button>
-
-                <button type="button" data-theme="terminal-journal">
-                    Terminal
-                </button>
-
-                <button type="button" data-theme="technical-blueprint">
-                    Blueprint
-                </button>
-
-                <button type="button" data-theme="industrial-dark">
-                    Industrial
-                </button>
-
-                <button type="button" data-theme="warm-editorial">
-                    Warm
-                </button>
-
-                <button type="button" data-theme="graphite-orange">
-                    Graphite
-                </button>
-            </div>
-
-            <!-- copywrite info -->
-            <div class="footer-copywrite">
-                <p>&copy; 2026 Sam Flinders</p>
-            </div>
-
-         </footer>
-
-    </body>
-</html>

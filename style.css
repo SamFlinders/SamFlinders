@@ -1,9 +1,4 @@
 :root {
-    /* --background: #f2f3ef;
-    --text: #242c29;
-    --muted: #64716b;
-    --accent: #376b53;
-    --border: #bac3bb; */
 
     --font-body: Arial, sans-serif;
     --font-heading: monospace;
@@ -90,7 +85,9 @@ body {
     max-width: 1000px;
     margin: 40px auto;
     padding: 20px;
-    border: 1px solid var(--border);
+    /* border: 1px solid var(--border); */
+    transition: background-color 0.25s ease,
+    color 0.25s ease;
 }
 
 .site-header {
@@ -99,6 +96,8 @@ body {
     align-items: center;
     font-family: var(--font-heading), monospace;
     padding: 20px;
+    border: 1px solid var(--border);
+    background-color: var(--background);
 }
 
 .site-nav {
