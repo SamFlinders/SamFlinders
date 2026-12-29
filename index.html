@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta charset-"UTF-8">
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Sam Flinders Portfolio</title>
         <link rel="stylesheet" href="style.css">
@@ -10,7 +10,7 @@
 
     <body>
         <header>
-            <h1>Sam Flinders</h1>
+            <h1 class="title">Sam Flinders</h1>
 
             <nav>
                 <a href="index.html">Home</a>
@@ -20,30 +20,64 @@
             </nav>
 
         </header>
-        <h3>Composite Manufacturing</h3>
 
-        <p> Documenting my experience designing,
-             manufacturing, and testing composite structures
-        </p>
+        <main>
 
-        <figure>
-            <img src="Images/cf-test-unlabled.jpeg"
-            alt = "Composite test strips">
+            <section class="section-base">
+                <h2 class="section-title">Introduction</h2>
+                <article class="intro">
+                    <p>Welcome to my portfolio.</p>
+                    <p>Here you'll find my projects and work.</p>
+                </article>
+            </section>
 
-            <figcaption>
-                Unlabled, Rough Cut CF Test Strips. 10 Layers, Alternating 0º/45º
-            </figcaption>
-        </figure>
+            <section class="section-base">
+                <section class="card-title">
+                    <h2 class="section-title">Featured Pages</h2>
+                </section>  
 
-        <figure>
-            <img src="Images/test-strips-curing.jpeg"
-            alt = "Composite test strips">
+                <section class="card-container">
 
-            <figcaption>
-                Test Strip Panel Curing on Glass Table 
-            </figcaption>
-        </figure>
+                    <article class="card-project">
+                        <h3 class="card-title">High Powered Rocketry (BSLI)</h3>
 
+                        <figure>
+                            <img src="images/rolling-airframe-1.jpeg"
+                            alt = "Carbon fiber fabric being rolled onto an aluminum mandrel">
+
+                            <figcaption class="caption">
+                                New Airframe Manufacturing Technique
+                            </figcaption>
+                        </figure>
+
+                        <p class="card-body-text">
+                                My work in the design, simulation, manufacturing, and testing of a high-powered rocket for Buckeye Space Launch Initiative
+                        </p>
+
+                    </article>
+
+                    <article class="card-project">
+                        <h3 class="card-title">Senior Design Project</h3>
+
+                        <figure>
+                            <img src="images/Satellite-overview-drawing.png"
+                            alt = "Far Side Lunar Communication Satellite">
+
+                            <figcaption class="caption">
+                                Far-Side Lunar Communications Satellite
+                            </figcaption>
+                        </figure>
+
+                        <p class="card-body-text">
+                            This project involved designing a satellite for lunar communication. (more info later)
+                        </p>
+                    </article>
+                </section>
+            </section>
+
+        </main>
+
+        
 
     </body>
 </html>
