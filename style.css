@@ -125,7 +125,7 @@ body {
     display: flex;
     justify-content: center;
     background: var(--accent);
-    color: var(--text);
+    color: var(--on-accent);
     padding: 10px;
     font-family: var(--font-heading), monospace;
     margin: 10px;
@@ -145,6 +145,20 @@ body {
     border-radius: 8px;
     align-items: stretch;
     flex-direction: row;
+}
+
+.results-container {
+    display: flex;
+    flex-direction: row;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    justify-content: space-between;
+    padding: 10px;
+    margin: 10px;
+    gap: 10px;
+    border-radius: 8px;
+    align-items: stretch;
+    flex-direction: column;
 }
 
 .card-project {
@@ -199,6 +213,13 @@ body {
     flex: 1;
     min-width: 0;
     
+}
+
+/* Image Grid */
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
 }
 
 /* Footer */
